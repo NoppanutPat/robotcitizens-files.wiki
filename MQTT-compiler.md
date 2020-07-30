@@ -1,5 +1,5 @@
 # MQTT compiler
-  This use for compile C++ code with PAHO MQTT CPP library
+  This use for compile C++ code with PAHO MQTT CPP library on beaglebone blue with kernel version 4.19
 ## Preparation
     git clone https://github.com/eclipse/paho.mqtt.c.git
     cd paho.mqtt.c
