@@ -15,4 +15,7 @@
     sudo ldconfig
 ## Usage
     ./compile filename target_name
+
+## Download compiler
+  [Download page](https://github.com/NoppanutPat/robotcitizens-files/releases/tag/v1.0.0)
  
